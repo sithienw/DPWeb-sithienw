@@ -1,0 +1,134 @@
+/* Reset & Base Styles */
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	background-color: #f4f5f7;
+	color: #1f2937;
+}
+
+/* Navbar Container (SNCF Deep Slate/Navy Theme) */
+.navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #0c131f;
+	padding: 0 2rem;
+	height: 64px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.brand {
+	font-size: 1.5rem;
+	font-weight: 800;
+	letter-spacing: 1px;
+	color: #ffffff;
+}
+
+.brand span {
+	color: #e2007a; /* SNCF Carmine/Magenta Accent */
+	font-weight: 400;
+}
+
+/* Top-Level Menu */
+.menu {
+	list-style: none;
+	display: flex;
+	gap: 0.5rem;
+}
+
+.menu-item {
+	position: relative;
+}
+
+.menu-item > a {
+	display: block;
+	padding: 0 1.25rem;
+	line-height: 64px;
+	color: #e5e7eb;
+	text-decoration: none;
+	font-weight: 500;
+	font-size: 0.95rem;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Indicator arrow for items with dropdowns */
+.menu-item:has(.dropdown) > a::after {
+	content: " ▾";
+	font-size: 0.8rem;
+	margin-left: 4px;
+	color: #e2007a;
+}
+
+.menu-item:hover > a,
+.menu-item:focus-within > a {
+	background-color: #1a2639;
+	color: #ffffff;
+	box-shadow: inset 0 -3px 0 #e2007a;
+}
+
+/* Dropdown Submenu */
+.dropdown {
+	list-style: none;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	min-width: 230px;
+	background-color: #1a2639;
+	border-radius: 0 0 8px 8px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+	overflow: hidden;
+
+	/* Hidden State (Allows smooth CSS transition) */
+	opacity: 0;
+	visibility: hidden;
+	transform: translateY(-8px);
+	transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+	z-index: 100;
+}
+
+/* Reveal Dropdown on Hover or Keyboard Focus */
+.menu-item:hover .dropdown,
+.menu-item:focus-within .dropdown {
+	opacity: 1;
+	visibility: visible;
+	transform: translateY(0);
+}
+
+.dropdown li a {
+	display: block;
+	padding: 0.85rem 1.25rem;
+	color: #d1d5db;
+	text-decoration: none;
+	font-size: 0.9rem;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+	transition: background-color 0.15s ease, padding-left 0.15s ease, color 0.15s ease;
+}
+
+.dropdown li:last-child a {
+	border-bottom: none;
+}
+
+.dropdown li a:hover,
+.dropdown li a:focus {
+	background-color: #e2007a;
+	color: #ffffff;
+	padding-left: 1.5rem;
+}
+
+/* Main Page Placeholder */
+.content {
+	max-width: 800px;
+	margin: 4rem auto;
+	padding: 0 2rem;
+	text-align: center;
+}
+
+.content h1 {
+	margin-bottom: 0.75rem;
+	color: #0c131f;
+}
