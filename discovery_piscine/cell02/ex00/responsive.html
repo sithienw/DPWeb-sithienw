@@ -1,49 +1,10 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>tab</title>
-  <style>
-    /* 1. Reset default browser spacing and ensure borders stay inside dimensions */
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    /* 2. Force the HTML and Body to fill the exact viewport */
-    html, body {
-      width: 100%;
-      height: 100%;
-      overflow: hidden; /* Prevents unwanted scrollbars from borders */
-    }
-
-    /* 3. Use viewport units (vw/vh) so the table scales with the window */
-    table {
-      width: 100vw;
-      height: 100vh;
-      border-collapse: collapse;
-      table-layout: fixed; /* Forces columns to obey the 50% width strictly */
-    }
-
-    td {
-      width: 50%;
-      height: 100%;
-      border: 1px solid black;
-      color: white;
-      font-family: Arial, sans-serif;
-      /* Responsive font size and padding that shrink with the window */
-      font-size: clamp(14px, 3vw, 32px); 
-      padding-left: 2vw;
-    }
-
-    .human {
-      background-color: #2E1A47;
-    }
-
-    .machine {
-      background-color: #3B5998;
-    }
-  </style>
+  <link rel="stylesheet" href="responsive.css">
 </head>
 <body>
   <table>
