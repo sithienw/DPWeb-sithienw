@@ -1,0 +1,39 @@
+/* 1. Reset default browser spacing and ensure borders stay inside dimensions */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Force the HTML and Body to fill the exact viewport */
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* 3. Scale the table with the viewport */
+table {
+  width: 100vw;
+  height: 100vh;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+td {
+  width: 50%;
+  height: 100%;
+  border: 1px solid black;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: clamp(14px, 3vw, 32px);
+  padding-left: 2vw;
+}
+
+.human {
+  background-color: #2E1A47;
+}
+
+.machine {
+  background-color: #3B5998;
+}
