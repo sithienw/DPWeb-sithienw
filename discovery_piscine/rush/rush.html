@@ -1,1 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MANTOU & PARTNERS CAT CAFE LTD.</title>
+  <style>
+    body {
+      background-color: #ffffff;
+      color: #000080;
+      font-family: "Times New Roman", Times, serif;
+      margin: 0;
+      padding: 0;
+    }
 
+    nav {
+      position: sticky;
+      top: 0;
+      background-color: #ffffff;
+      border-bottom: 1px solid #808080;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #000080;
+      margin: 0 12px;
+      font-size: 16px;
+    }
+
+    nav a:visited {
+      color: #551a8b;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 15px;
+    }
+
+    header {
+      text-align: center;
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    .address {
+      font-size: 14px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #808080;
+      margin: 18px 0;
+    }
+
+    .cat-photo {
+      text-align: center;
+      margin: 15px 0;
+    }
+
+    .cat-photo img {
+      max-width: 100%;
+      width: 380px;
+      height: auto;
+      border: 1px solid #000080;
+    }
+
+    .cat-photo p {
+      font-size: 13px;
+      margin-top: 5px;
+    }
+
+    .two-columns {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .column {
+      width: 48%;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 12px;
+      font-size: 16px;
+    }
+
+    .small-note {
+      display: block;
+      font-size: 12px;
+      margin-top: 2px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #808080;
+      padding: 8px;
+      text-align: left;
+      font-size: 15px;
+    }
+
+    form {
+      margin-top: 10px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-size: 15px;
+    }
+
+    input, select {
+      width: 100%;
+      max-width: 300px;
+      padding: 5px;
+      margin-top: 4px;
+      font-family: "Times New Roman", Times, serif;
+      font-size: 15px;
+      border: 1px solid #808080;
+    }
+
+    button {
+      margin-top: 12px;
+      padding: 6px 14px;
+      font-family: "Times New Roman", Times, serif;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    #result {
+      margin-top: 12px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    footer {
+      font-size: 12px;
+      text-align: center;
+      padding-bottom: 20px;
+    }
+
+    @media (max-width: 650px) {
+      .two-columns {
+        flex-direction: column;
+      }
+
+      .column {
+        width: 100%;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 4px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#cats">Resident Cats</a>
+    <a href="#hours-menu">Hours &amp; Menu</a>
+    <a href="#visit-form">Visit Reservation</a>
+  </nav>
+
+  <div class="container">
+    <header>
+      <h1>MANTOU &amp; PARTNERS CAT CAFE LTD.</h1>
+      <p class="address">221B Baker Street</p>
+      <p class="address">London, NW1 6XE</p>
+      <p class="address">Official Home Page</p>
+    </header>
+
+    <hr>
+
+    <div class="cat-photo">
+      <img src="image_ea0f83.jpg" alt="Mantou the white cat resting between two yellow pillows on a gray sofa">
+      <p>Chairman Mantou (Chief Nap Officer) on the Main Lounge Sofa</p>
+    </div>
+
+    <hr>
+
+    <section id="cats">
+      <h2>Resident Cats Directory</h2>
+      <div class="two-columns">
+        <div class="column">
+          <ul>
+            <li>
+              <strong>Mantou (Chairman)</strong>
+              <span class="small-note">White British Shorthair - Enjoys yellow corduroy pillows and afternoon naps</span>
+            </li>
+            <li>
+              <strong>Mochi (Vice Chairman)</strong>
+              <span class="small-note">Tuxedo Cat - Greets guests at the front door every morning</span>
+            </li>
+            <li>
+              <strong>Sine</strong>
+              <span class="small-note">Orange Tabby - Specialises in sitting near warm teacups</span>
+            </li>
+          </ul>
+        </div>
+        <div class="column">
+          <ul>
+            <li>
+              <strong>Pi</strong>
+              <span class="small-note">Grey Domestic Shorthair - Enjoys quiet reading corners</span>
+            </li>
+            <li>
+              <strong>Malai</strong>
+              <span class="small-note">Calico - Active during evening playtime hours</span>
+            </li>
+            <li>
+              <strong>Cafe Rules &amp; Adoption Info</strong>
+              <span class="small-note">Updated December 2026 - Wash hands before petting resident cats</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <section id="hours-menu">
+      <h2>Cafe Hours &amp; Menu Prices</h2>
+      <p>Open Tuesday through Sunday from 9:00 AM to 6:00 PM. Closed Mondays for deep cleaning.</p>
+      <table>
+        <tr>
+          <th>Item</th>
+          <th>Description</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Lounge Entry (1 Hour)</td>
+          <td>Includes access to the cat lounge and free Wi-Fi</td>
+          <td>&pound;6.50</td>
+        </tr>
+        <tr>
+          <td>House Drip Coffee</td>
+          <td>Freshly brewed medium roast coffee (hot or iced)</td>
+          <td>&pound;2.50</td>
+        </tr>
+        <tr>
+          <td>Earl Grey Tea</td>
+          <td>Hot black tea served with lemon or milk</td>
+          <td>&pound;2.25</td>
+        </tr>
+        <tr>
+          <td>Cat-Shaped Shortbread Biscuit</td>
+          <td>Baked fresh every morning in our kitchen</td>
+          <td>&pound;2.00</td>
+        </tr>
+      </table>
+    </section>
+
+    <hr>
+
+    <section id="visit-form">
+      <h2>Reserve a Visit</h2>
+      <p>Fill out the form below to check availability and confirm your spot in the cat lounge.</p>
+      <form id="bookingForm">
+        <label for="visitorName">Your Name:</label>
+        <input type="text" id="visitorName" required>
+
+        <label for="visitDay">Preferred Day:</label>
+        <select id="visitDay">
+          <option value="Tuesday">Tuesday</option>
+          <option value="Wednesday">Wednesday</option>
+          <option value="Thursday">Thursday</option>
+          <option value="Friday">Friday</option>
+          <option value="Saturday">Saturday</option>
+          <option value="Sunday">Sunday</option>
+        </select>
+
+        <label for="guestCount">Number of Guests:</label>
+        <input type="number" id="guestCount" min="1" max="6" value="1" required>
+
+        <br>
+        <button type="submit">Confirm Reservation</button>
+      </form>
+      <p id="result"></p>
+    </section>
+
+    <hr>
+
+    <footer>
+      <p>If you have any questions about our cats or cafe hours, please call 020 7946 0199.</p>
+      <p>Copyright &copy; 1998-2026 Mantou &amp; Partners Cat Cafe Ltd.</p>
+    </footer>
+  </div>
+
+  <script>
+    const form = document.getElementById("bookingForm");
+    const result = document.getElementById("result");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault();
+      const name = document.getElementById("visitorName").value;
+      const day = document.getElementById("visitDay").value;
+      const guests = document.getElementById("guestCount").value;
+
+      result.textContent = "Thank you, " + name + "! Your reservation for " + guests + " guest(s) on " + day + " is confirmed.";
+    });
+  </script>
+
+</body>
+</html>
